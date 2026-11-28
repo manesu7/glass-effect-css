@@ -1,0 +1,153 @@
+body {
+    /* background: rgb(21, 21, 21); */
+    background: rgb(30, 30, 19);
+}
+
+
+.wrapper{
+    width: 400px;
+    height: 250px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 20px;
+    background: rgba(255,255,255,.01);
+    /* backdrop-filter: blur(5px); */
+    backdrop-filter: opacity(50%);
+    box-shadow: 6px 6px 12px rgba(0,0,0,  .12),
+                -6p -6px 12px rgba(0,0,0, .12);
+    border: 5px solid #e80b64;
+            }
+
+
+            .rect{
+                width: 400px;
+                height: 250px;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                border-radius: 20px;
+                background: rgba(255, 255, 255, 0.01);
+                backdrop-filter: blur(15px);
+                box-shadow: 6px 6px 12px rgba(0,0,0,  .12),
+                            -6p -6px 12px rgba(0,0,0, .12);
+                border: .1px solid #058105;
+
+            }
+
+            .circle {
+                position: absolute;
+                border-radius: 50%;
+                }
+              .circle:nth-of-type(1) {
+                width: 100px;
+                height: 100px;
+                left: 140px;
+                bottom: 190px;
+                background: linear-gradient(to bottom, #fb00ff, #ff0000);
+                offset-position: bottom left;
+                offset-path: ray(20deg);
+            }
+
+
+            .circle:nth-of-type(2) {
+                width: 100px;
+                height: 100px;
+                right: 150px;
+                top: 200px;
+                background: linear-gradient(to top, #00ff00, rgb(255, 255, 0));
+                offset-position: top right;
+                offset-path: ray(20deg);
+            }
+
+            .circle:nth-of-type(3) {
+                width: 100px;
+                height: 100px;
+                left: 130px;
+                bottom: 400px;
+                background: linear-gradient(to bottom, #2d2de4, red, orange);
+                offset-position: left top;
+                offset-path: ray(20deg);
+
+            }
+
+
+            .circle:nth-of-type(4) {
+                width: 100px;
+                height: 100px;
+                right: 140px;
+                bottom: 200px;
+                background: linear-gradient(to top, blue, yellow);
+                offset-position: right bottom;
+                offset-path: ray(20deg);
+            }
+
+
+
+/* body{
+    background: rgb(51, 24, 24);
+}
+.wrapper{
+    width: 400px;
+    height: 250px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 20px;
+    background: rgba(255,255,255,.01);
+    backdrop-filter: blur(15px);
+    box-shadow: 6px 6px 12px rgba(0,0,0,  .12),
+                -6p -6px 12px rgba(0,0,0, .12);
+    border: 1px solid #fff;
+    z-index: 100;
+            }
+
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    z-index: 10;
+  }
+
+.circle:nth-of-type(1) {
+    width: 100px;
+    height: 100px;
+    left: 140px;
+    bottom: 190px;
+    background: linear-gradient(to bottom, #fb00ff, #ff0000);
+    offset-position: bottom left;
+}
+
+
+.circle:nth-of-type(2) {
+    width: 100px;
+    height: 100px;
+    right: 150px;
+    top: 200px;
+    background: linear-gradient(to top, #00ff00, rgb(255, 255, 0));
+    offset-position: top right;
+}
+
+.circle:nth-of-type(3) {
+    width: 100px;
+    height: 100px;
+    left: 130px;
+    bottom: 400px;
+    background: linear-gradient(to bottom, #2d2de4, red, orange);
+    offset-position: left top;
+    z-index: -5;
+}
+
+
+.circle:nth-of-type(4) {
+    width: 100px;
+    height: 100px;
+    right: 140px;
+    bottom: 200px;
+    background: linear-gradient(to top, blue, yellow);
+    offset-position: right bottom;
+}
+
+ */
